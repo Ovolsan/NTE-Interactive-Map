@@ -10,7 +10,8 @@
 
 <p align="center">
   <a href="https://github.com/Ovolsan/NTE-Interactive-Map/releases/latest"><b>⬇ Скачать</b></a> ·
-  <a href="https://ovolsan.github.io/NTE-Interactive-Map/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BC%D0%BE%D0%B4%D0%B0.html"><b>📖 Полное описание</b></a>
+  <a href="https://ovolsan.github.io/NTE-Interactive-Map/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BC%D0%BE%D0%B4%D0%B0.html"><b>📖 Полное описание</b></a> ·
+  <a href="https://discord.com/invite/TNevady"><b>💬 Discord</b></a>
 </p>
 
 ---
@@ -92,7 +93,8 @@
 [полном описании](https://ovolsan.github.io/NTE-Interactive-Map/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BC%D0%BE%D0%B4%D0%B0.html)
 (файл [`Описание мода.html`](Описание%20мода.html) лежит и в архиве релиза).
 
-Это бета-версия. Если что-то работает не так, создайте [issue](https://github.com/Ovolsan/NTE-Interactive-Map/issues).
+Это бета-версия. Если что-то работает не так, создайте [issue](https://github.com/Ovolsan/NTE-Interactive-Map/issues)
+или напишите в мой [Discord](https://discord.com/invite/TNevady) — там же вопросы и пожелания.
 
 Места кошельков, сейфов, монстров, камней оракула, подарков и посылок взяты с интерактивной карты
 [StarDB](https://nte.stardb.gg/map) и сверены с файлами игры.
