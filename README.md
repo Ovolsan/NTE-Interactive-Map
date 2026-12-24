@@ -65,7 +65,7 @@
 </p>
 
 <p align="center">
-  <img src="images/map-menu.jpg" width="100%" alt="Метки на большой карте и открытое меню настроек"><br>
+  <img src="images/map-menu-1.1.jpg" width="100%" alt="Метки на большой карте и открытое меню настроек"><br>
   <sub>Метки на большой карте и меню настроек: кнопка с кошельком слева от лупы</sub>
 </p>
 
@@ -76,11 +76,29 @@
       <sub>Миникарта: кошельки и еда, еда рядом показана значками самих предметов</sub>
     </td>
     <td align="center" width="60%">
-      <img src="images/menu-en.webp" alt="Меню настроек на английском"><br>
-      <sub>То же меню, когда игра на английском</sub>
+      <img src="images/map.jpg" alt="Метки на большой карте вблизи"><br>
+      <sub>Большая карта вблизи: кошельки, коробки, еда и монстры</sub>
     </td>
   </tr>
 </table>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="images/menu-en-1.1.jpg" alt="Меню настроек на английском"><br>
+      <sub>То же меню, когда игра на английском</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="images/settings-zh.jpg" alt="Подробные настройки столбов света на китайском"><br>
+      <sub>Подробные настройки столбов, когда игра на китайском</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="images/marker-editor.jpg" width="80%" alt="Окно редактора меток"><br>
+  <sub>Редактор меток — отдельная программа</sub>
+</p>
 
 ## Установка
 
